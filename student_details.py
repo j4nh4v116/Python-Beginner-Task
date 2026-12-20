@@ -1,0 +1,10 @@
+name = input("Enter student name: ")
+roll = int(input("Enter roll number: "))
+age = int(input("Enter age: "))
+cgpa = float(input("Enter CGPA: "))
+
+print("\n----- STUDENT DETAILS -----")
+print("Name:", name)
+print("Roll Number:", roll)
+print("Age:", age)
+print("CGPA:", cgpa)
